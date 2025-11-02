@@ -1,0 +1,23 @@
+# For Google API (YouTube)
+google-api-python-client
+
+# For Data Handling
+pandas
+numpy
+
+# For Labeling & NLP
+vaderSentiment
+nltk
+
+# For ML Models (Classic)
+scikit-learn
+
+# For Deep Learning (Hugging Face & PyTorch)
+transformers
+datasets
+evaluate
+torch
+accelerate>=0.26.0
+
+# For handling environment variables (API Key)
+python-dotenv
