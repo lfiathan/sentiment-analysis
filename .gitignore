@@ -1,0 +1,8 @@
+.venv
+my_sentiment_model/
+pycache__/
+__pycache__/
+Users:.fileloc
+.DS_Store
+model
+sentiment_trainer_output
